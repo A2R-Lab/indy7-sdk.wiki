@@ -30,22 +30,5 @@ You will need gRPC, CUDA, ROS 2, and MuJoCo.
     `cmake --build .`
 
 ## Usage
-
-### Building
-* From the workspace root directory, execute:
-
-    `colcon build`
-* After the build completes, source the setup file to make the workspace packages accessible to ROS 2: 
-
-    `source install/setup.bash`
-
-
-### Running
-Indy7 SDK uses launchfiles to streamline execution of ROS 2 nodes. Run them using the following commands:
-* Physical Indy7:
-
-    `ros2 launch robot_driver robot_control.launch.py`
-* Simulated Indy7:
-
-    `ros2 launch robot_driver sim_control.launch.py`
+See [How to Use](https://github.com/A2R-Lab/indy7-sdk/wiki/How-to-Use)
 
