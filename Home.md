@@ -15,6 +15,12 @@ Indy7 SDK is a ROS 2 package for Neuromeka's Indy7 robot manipulator. The packag
 
 The robot driver node buffers communication between MPCGPU and the robot interface, allowing each to run at different frequencies while ensuring the correct data is being passed at every time step. See [How it Works](https://github.com/A2R-Lab/indy7-sdk/wiki/How-it-Works) for more details.
 
+## Figure 8 trajectory tracking with MPCGPU
+
+https://github.com/user-attachments/assets/6791dc71-afd6-40be-bd61-55b9ad4005cb
+
+
+
 ## Directory Structure
 * indy7-sdk/ 
     * external/
