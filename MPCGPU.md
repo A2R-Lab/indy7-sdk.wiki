@@ -1,0 +1,1 @@
+MPCGPU is a GPU-accelerated, real-time Nonlinear Model Predictive Control (NMPC) solver that enables robots to execute complex motions while adapting to changes in their environment. It achieves this by solving trajectory optimization problems extremely quickly using parallel computing on a GPU.
