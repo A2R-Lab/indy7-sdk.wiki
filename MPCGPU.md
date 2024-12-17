@@ -1,4 +1,4 @@
-[MPCGPU](https://github.com/A2R-Lab/MPCGPU) is a GPU-accelerated trajectory optimization solver for real-time Nonlinear Model Predictive Control. It is used in the Indy7 SDK through [`TrajoptNode`](https://github.com/A2R-Lab/indy7-sdk/blob/main/src/trajopt/src/trajopt_node.cu), which is a ROS 2 node.
+[MPCGPU](https://github.com/A2R-Lab/MPCGPU) is a GPU-accelerated trajectory optimization solver for real-time Nonlinear Model Predictive Control. It is deployed in Indy7 SDK through [`TrajoptNode`](https://github.com/A2R-Lab/indy7-sdk/blob/main/src/trajopt/src/trajopt_node.cu), which is a ROS 2 node.
 
 ![image](https://github.com/user-attachments/assets/eab49f8f-9052-46c1-a9d4-c72491014bbd)
 
