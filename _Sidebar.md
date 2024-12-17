@@ -4,6 +4,7 @@
 * [MPCGPU](https://github.com/A2R-Lab/indy7-sdk/wiki/MPCGPU)
     * [Math](https://github.com/A2R-Lab/indy7-sdk/wiki/MPCGPU-Math)
 * [Robot Driver Node](https://github.com/A2R-Lab/indy7-sdk/wiki/Robot-Driver-Node)
+    * [Sim Driver Node](https://github.com/A2R-Lab/indy7-sdk/wiki/Sim-Driver-Node)
 * [Robot Interface](https://github.com/A2R-Lab/indy7-sdk/wiki/Robot-Interface)
     * [Indy7](https://github.com/A2R-Lab/indy7-sdk/wiki/Indy7)
     * [MuJoCo](https://github.com/A2R-Lab/indy7-sdk/wiki/MuJoCo)
