@@ -1,6 +1,5 @@
 * [Home](https://github.com/A2R-Lab/indy7-sdk/wiki)
 * [Getting Started](https://github.com/A2R-Lab/indy7-sdk/wiki/Getting-Started)
-* [How it Works](https://github.com/A2R-Lab/indy7-sdk/wiki/How-it-Works)
 * [How to Use](https://github.com/A2R-Lab/indy7-sdk/wiki/How-to-Use)
 * [MPCGPU](https://github.com/A2R-Lab/indy7-sdk/wiki/MPCGPU)
     * [Math](https://github.com/A2R-Lab/indy7-sdk/wiki/MPCGPU-Math)
