@@ -42,11 +42,11 @@ Represents a complete joint-space trajectory consisting of multiple knot points.
 - `header` (std_msgs/Header)
   - Standard ROS2 message header containing timestamp and frame information
 - `knot_points` (uint32)
-  - Number of waypoints in the trajectory
+  - Number of knot points in the trajectory
 - `dt` (float64)
   - Time step between trajectory points in seconds
 - `points` (JointTrajectoryPoint[])
-  - Array of trajectory waypoints
+  - Array of trajectory knot points
   - Each point contains position, velocity, and torque targets
   - Points should be evenly spaced in time according to `dt`
 
