@@ -1,6 +1,5 @@
 `SimDriverNode` is a ROS2 node that manages communication between MPCGPU and a robot simulator. It provides a simulated execution environment that mirrors the behavior of the real [robot driver](https://github.com/A2R-Lab/indy7-sdk/wiki/Robot-Driver-Node/_edit), allowing for testing and validation of trajectories in a safe, virtual environment.
 
-## Overview
 This node has three primary responsibilities:
 1. Execute incoming joint trajectories in simulation
 3. Publish joint commands to the simulator
