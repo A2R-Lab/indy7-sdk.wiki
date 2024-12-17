@@ -1,5 +1,3 @@
-## Overview
-
 The [`indy7_msgs`](https://github.com/A2R-Lab/indy7-sdk/tree/main/src/indy7_msgs) package provides message definitions for working with 6-DOF robotic manipulators, designed for trajectory control and state monitoring.
 
 ## JointState
