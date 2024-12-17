@@ -1,6 +1,6 @@
 # MPCGPU Math
 
-This document outlines the core mathematical concepts behind the MPCGPU solver.
+This document outlines the mathematical background for the MPCGPU solver.
 
 ## Direct Trajectory Optimization
 
