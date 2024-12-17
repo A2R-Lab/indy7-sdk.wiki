@@ -1,6 +1,5 @@
 `RobotDriverNode` is a ROS 2 node that serves as a communication interface between MPCGPU and robot hardware. It manages real-time trajectory execution while maintaining bidirectional communication with an Indy7 robotic arm.
- 
-## Overview
+
 This node has two primary responsibilities:
 1. Execute incoming joint trajectories with precise timing
 2. Poll and publish real-time joint states from the robot
