@@ -30,6 +30,7 @@ Duration timestep_ = 0.01;  // 10ms timestep
 float pcg_exit_tol_ = 5e-4; // PCG convergence tolerance
 int pcg_max_iter_ = 173;    // Maximum PCG iterations
 ```
+Other MPCGPU parameters can be changed in `external/MPCGPU/include/common/settings.cuh`
 
 ### TrajoptSolver class
 ```cpp
