@@ -1,3 +1,8 @@
+### Neuromeka Documentation
+* [Conty](http://docs.neuromeka.com/3.2.0/en/Conty/conty/) (Tablet app)
+* [Indy API](http://docs.neuromeka.com/3.2.0/en/IndyAPI/indydcp3_1/)
+* [Indy SDK](http://docs.neuromeka.com/3.2.0/en/IndySDK/section1/) (research platform)
+
 ### Robot Setup
 1. Turn on the robot's control box
 2. Connect tablet with USB and open Conty3.0
