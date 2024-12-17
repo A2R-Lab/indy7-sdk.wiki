@@ -33,15 +33,6 @@ int pcg_max_iter_ = 173;    // Maximum PCG iterations
 Other MPCGPU parameters can be changed in:
  `external/MPCGPU/include/common/settings.cuh`
 
-### TrajoptSolver class
-```cpp
-TrajoptSolver<float, 12, 6, 128, 128>
-// - float: Computation precision
-// - 12: State size (6 positions + 6 velocities)
-// - 6: Control size (joint torques)
-// - 128: Batch size
-// - 128: Knot points
-```
 
 ## Usage
 
