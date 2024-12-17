@@ -1,4 +1,4 @@
-Communication with Indy7 is done through the IndyAPI, which uses gRPC under the hood. For the simulation interface, see [MuJoCo](https://github.com/A2R-Lab/indy7-sdk/wiki/MuJoCo)
+Communication with [Indy7](https://github.com/A2R-Lab/indy7-sdk/wiki/Indy7) is done through the IndyAPI, which uses gRPC under the hood. For the simulation interface, see [MuJoCo](https://github.com/A2R-Lab/indy7-sdk/wiki/MuJoCo)
 
 ## Indy7JointController
 
