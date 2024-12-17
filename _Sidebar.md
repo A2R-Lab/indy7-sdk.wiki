@@ -8,3 +8,4 @@
 * [Robot Interface](https://github.com/A2R-Lab/indy7-sdk/wiki/Robot-Interface)
     * [Indy7](https://github.com/A2R-Lab/indy7-sdk/wiki/Indy7)
     * [MuJoCo](https://github.com/A2R-Lab/indy7-sdk/wiki/MuJoCo)
+* [indy7_msgs](https://github.com/A2R-Lab/indy7-sdk/wiki/indy_7msgs)
