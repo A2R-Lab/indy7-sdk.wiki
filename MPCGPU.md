@@ -1,5 +1,7 @@
 [MPCGPU](https://github.com/A2R-Lab/MPCGPU) is a GPU-accelerated trajectory optimization solver for real-time Nonlinear Model Predictive Control.
 
+![image](https://github.com/user-attachments/assets/eab49f8f-9052-46c1-a9d4-c72491014bbd)
+
 See [here](https://github.com/A2R-Lab/indy7-sdk/wiki/MPCGPU-Math) for mathematical background.
 
 ## Key Features
